@@ -1,4 +1,4 @@
-[A faire](A faire)
+[A faire](A-faire)
 
 ## Organisation des classes
 
